@@ -1,0 +1,81 @@
+/* 1 — Línea superior del título */
+header {
+    border-bottom: 5px solid black;
+    text-align: center;
+    padding: 10px;
+}
+/* fondo azul suave y texto legible */
+body {
+    background-color: #708bb5; /* fondo azul suave */
+    color: #000;               /* texto legible sobre el fondo */
+    margin: 0;
+}
+
+/* 2 — Imagen: derecha en escritorio, centrada arriba en móvil */
+.foto {
+    float: none ;     /* punto 16 // a la derecha en pantallas grandes */
+    margin: 10px 0 20px 20px;   /* separa la imagen del texto (izq = 20px) */
+    border: 5px solid  black;
+    max-width: 50%; /* punto 15 */
+    height: auto;
+    display: block;
+}
+
+/* 4 — Esquinas superiores redondeadas del primer párrafo */
+.p1 {
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    
+    background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+    background-repeat: repeat; /* punto 12 */
+}
+
+/* 8 — Esquinas inferiores redondeadas del tercer párrafo */
+.p3 {
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+/* 5 — Sombras en los 3 párrafos */
+p {
+    width: 90%;   /* punto 10 */
+    margin: 10px auto;  /* punto 11 */
+    padding: 10px;
+    text-indent: 40px; /* punto 9 */
+    box-shadow: 5px 5px 10px gray;
+    border: 2px dashed black;
+}
+
+/* 6 — Línea superior del pie */
+footer {
+    margin-top: 20px;
+    border-top: 5px solid black;
+    text-align: center;
+    padding-top: 15px;
+}
+
+/* 7 — Línea roja de 5px a la izquierda del menú */
+footer a {
+    border-left: 5px solid red;
+    padding-left: 5px;
+    text-decoration: none;
+    color: black;
+}
+
+/* 14 — Al pasar el mouse se subraya en rojo */
+footer a:hover {
+    text-decoration: underline;
+    text-decoration-color: red;
+}
+
+/* 13 — MEDIA QUERY */
+@media all and (max-width: 500px) {
+
+    .foto {
+        border-color: rgb(81, 0, 255);      /* borde azul */
+        width: 90%;             /* ocupa 90% */
+        float: none;            /* deja de flotar */
+        display: block;
+        margin: 0 auto;         /* centrada */
+    }
+}
